@@ -1,0 +1,8 @@
+acl_num = int(input("Ingrese el número de ACL IPv4: "))
+
+if 1 <= acl_num <= 99:
+    print("La ACL es Estándar.")
+elif 100 <= acl_num <= 199:
+    print("La ACL es Extendida.")
+else:
+    print("El número no corresponde a una ACL IPv4 estándar ni extendida.")
